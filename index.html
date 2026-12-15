@@ -1,6 +1,11 @@
 <!doctype html>
 <html>
   <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet" />
     <link rel="stylesheet" href="main.css" />
     <title>Todd Hansberger's Resume</title>
   </head>
@@ -9,73 +14,117 @@
     <header>
       <h1>Todd Hansberger</h1>
       <aside>
-        <p>United States</p>
-        <p>thansber@gmail.com</p>
-        <p>
-          <a href="https://github.com/thansber">https://github.com/thansber</a>
-        </p>
+        <ol>
+          <li>Downingtown, PA</li>
+          <li>610-585-2370</li>
+          <li><a href="mailto:thansber@gmail.com">thansber@gmail.com</a></li>
+          <li><a href="https://github.com/thansber">GitHub</a></li>
+          <li>
+            <a href="https://www.linkedin.com/in/todd-hansberger/">LinkedIn</a>
+          </li>
+        </ol>
       </aside>
     </header>
 
-    <section id="tenets">
-      <p>Constantly be in a state of learning.</p>
-      <p>Don't repeat yourself.</p>
-      <p>Make the world (and your code) a little better every day.</p>
-
-      <p class="summary">These are my tenets of software development.</p>
+    <section id="introduction">
+      <p>
+        Software engineer with over 20 years of experience that includes lead
+        roles in delivery of applications and features with tens of millions of
+        users worldwide. Offers diverse experience in development of solutions
+        for multiple industries including media streaming, healthtech,
+        e-commerce, and document management. Guided by core tenets:
+        <span class="tenet">Constantly be in a state of learning.</span>
+        <span class="tenet">Don't repeat yourself.</span>
+        <span class="tenet">
+          Make the world (and your code) a little better every day.
+        </span>
+      </p>
     </section>
 
     <h2>Experience</h2>
     <section class="job">
       <h3>
-        <span class="company">Warner Bros. Discovery</span>
-        <span class="timeframe">Feb 2022 - Dec 2026</span>
+        <div class="employment">
+          <span class="institution">Warner Bros. Discovery</span>
+          <span class="position">Senior Software Engineer</span>
+          <span class="location">(remote)</span>
+        </div>
+        <p class="timeframe">Feb 2022 - Dec 2026</p>
       </h3>
-      <h4>
-        Senior Software Engineer
-        <p class="skills">
-          React, Stencil, Typescript, SCSS, Jest, SDKs, Grafana, Kibana
-        </p>
-      </h4>
+
+      <p class="introduction">
+        Joined the Global Identity SDK team focused on greenfield development of
+        the HBO Max app after a merger with Discovery.
+      </p>
+
       <ul>
         <li>
-          Feature lead on HBO Max's web SDK for signup and login for both 1st
-          and 3rd party flows.
+          Served as feature lead during creation of an SDK that provided web
+          components to support a web application team in building the HBO Max
+          React app.
+          <ul>
+            <li>
+              Created a flow specific to EMEA partners for signup/sign-in that
+              accepted and validated form fields dynamically configured per
+              partner.
+            </li>
+            <li>
+              Consolidated several screens/routes in the client app into flows
+              managed by the SDK team, simplifying future maintenance needs
+              while reducing integration points between the SDK and the client
+              app.
+            </li>
+            <li>
+              Rebuilt the SDK's foundational library from scratch to support
+              connected devices (e.g. cable boxes, Roku), porting hundreds of
+              files with limited QA support. Later integrated the library with
+              the HBO Max web app.
+            </li>
+            <li>
+              Supported rollout of HBO Max to global regions (i.e. LATAM, EMEA,
+              APAC) by building unique features for each market. The HBO Max app
+              grew from 90M to 130M subscribers after global rollout.
+            </li>
+          </ul>
         </li>
         <li>
-          Collaborated with client and API teams to craft new features and
-          provide an SDK for clients that standardized integrating with several
-          APIs.
-        </li>
-        <li>
-          Mentored junior developers assisting them with onboarding, best coding
-          practices, and writing comprehensive Jira stories.
+          Mentored junior developers and supported onboarding. Advocated for and
+          enforced best coding practices, and wrote comprehensive Jira stories.
         </li>
         <li>
           Triaged production incidents as L1/L2 during on-call rotations
           leveraging Grafana and Kibana dashboards.
         </li>
-        <li>
-          Contributed to HBO Max growth from 90M to 130M subscribers and rolled
-          out to 4 global regions: US, LATAM, EMEA, and APAC.
-        </li>
+        <li>Accepted a buyout offer after a M&A event.</li>
       </ul>
+      <p class="skills">
+        Tech: React, Stencil, Typescript, SCSS, Jest, Vitest, SDKs, Grafana,
+        Kibana
+      </p>
     </section>
 
     <section class="job">
       <h3>
-        <span class="company">SemanticBits</span>
-        <span class="timeframe">May 2021 - Jan 2022</span>
+        <div class="employment">
+          <span class="institution">SemanticBits</span>
+          <span class="position">Senior Software Engineer</span>
+          <span class="location">(remote)</span>
+        </div>
+        <p class="timeframe">May 2021 - Jan 2022</p>
       </h3>
-      <h4>
-        Senior Software Engineer
-        <p class="skills">Angular, Material, Ngrx, Typescript, Jest</p>
-      </h4>
+
+      <p class="company-clarification">
+        SemanticBits built software and data systems for federal health agencies
+        and life sciences organizations (acquired by ICF in 2022).
+      </p>
+
+      <p class="introduction">
+        Hired to a front-end development team focused on enhancing and
+        maintaining EQRS, a newly-inherited web portal for kidney disease
+        patients that was built as 10 Angular sub-applications.
+      </p>
+
       <ul>
-        <li>
-          Maintained a patient web portal consisting of 10 Angular
-          sub-applications.
-        </li>
         <li>
           Upgraded all applications from Angular 4 to Angular 11, refactoring
           component logic to leverage Ngrx.
@@ -84,111 +133,81 @@
           Increased unit test coverage to meet government testing requirements.
         </li>
         <li>
-          Served as UI mentor for 6 Java developers to build new web
-          application.
+          Served as UI mentor for a team of Java developers during their
+          development of a new web application.
         </li>
       </ul>
+      <p class="skills">Tech: Angular, Material, Ngrx, Typescript, Jest</p>
     </section>
 
     <section class="job">
       <h3>
-        <span class="company">Comcast</span>
-        <span class="timeframe">Jan 2017 - May 2021</span>
+        <div class="employment">
+          <span class="institution">Comcast</span>
+          <span class="position">Principal Software Engineer</span>
+        </div>
+        <p class="timeframe">Sep 2011 - May 2021</p>
       </h3>
-      <h4>
-        Principal Software Engineer
-        <p class="skills">
-          Angular, Redux, Ngrx, Lit, Storybook, Jest, Testcafe, Concourse
-        </p>
-      </h4>
+
+      <p class="introduction">
+        Joined Comcast as a consultant embedded on a team focused on delivering
+        the Xfinity streaming app. Accepted an FTE role as the second member of
+        a team assigned to maintain Timeline, a client application used by call
+        agents and onsite technicians to assist with customer interactions.
+      </p>
+
       <ul>
         <li>
-          Re-built client application from scratch in Angular 10 and NgRx, used
-          by call agents and onsite technicians to assist with customer
-          interactions.
-        </li>
-        <li>Created a shared web component library in lit-element.</li>
-        <li>
-          Served as Tech Lead for team, managing JIRA tickets, release notes,
-          2-3 developers.
-        </li>
-        <li>Wrote pipeline jobs in Concourse to manage our CI/CD process.</li>
-      </ul>
-    </section>
-
-    <section class="job">
-      <h3>
-        <span class="company">FIS</span>
-        <span class="timeframe">Sep 2011 - Oct 2016</span>
-      </h3>
-      <h4>
-        Lead Senior Consultant
-        <p class="skills">
-          Angular, Backbone, Ruby, Polymer, Python, Java 8, Spring, Gradle,
-          Swagger
-        </p>
-      </h4>
-      <ul>
-        <li>
-          Augmented Angular web application that aggregated all interaction
-          between customers and client to assist agents and techs with
-          diagnosing customer issues.
+          Played key role in development of Xfinity’s streaming app.
+          <ul>
+            <li>
+              Built single-page web application with Backbone.js and Ruby on
+              Rails, and created extensive unit tests.
+            </li>
+            <li>
+              Led effort to rebuild application from scratch replacing
+              Backbone.js with Polymer.
+            </li>
+            <li>
+              Converted a Java 7/Spring MVC REST API to a Java 8/Spring Boot
+              REST API adapter for Xfinity Home Security.
+            </li>
+          </ul>
         </li>
         <li>
-          Convert existing Java 7/Spring MVC REST API to a Java 8/Spring Boot
-          REST API adapter.
-        </li>
-        <li>
-          Build single-page web application with Backbone.js and Ruby-on-Rails
-          along with extensive unit tests.
-        </li>
-        <li>
-          Led effort to rebuild application from scratch replacing Backbone.js
-          with Polymer.
+          Served as tech lead for full rewrite of the Timeline application and
+          upgrade from Angular 2 to Angular 10.
+          <ul>
+            <li>
+              Guided a team of 3 developers in day-to-day work and managed JIRA
+              tickets and release notes.
+            </li>
+            <li>Contributed to hands-on development in Angular 10 and NgRx.</li>
+            <li>Created a shared web component library in lit-element.</li>
+            <li>Wrote pipeline jobs in Concourse to manage CI/CD processes.</li>
+          </ul>
         </li>
       </ul>
+      <p class="skills">
+        Tech: Angular, Redux, Ngrx, Lit, Storybook, Jest, Testcafe, Concourse,
+        Backbone, Ruby, Polymer, Python, Java 8, Spring, Gradle, Swagger
+      </p>
     </section>
 
-    <section class="job">
-      <h3>
-        <span class="company">Arris Systems Inc.</span>
-        <span class="timeframe">2007 - 2011</span>
-      </h3>
-      <h4>
-        Senior Software Engineer
-        <p class="skills">Java, JQuery, Spring</p>
-      </h4>
-    </section>
-
-    <section class="job">
-      <h3>
-        <span class="company">GSI Commerce</span>
-        <span class="timeframe">2005 - 2007</span>
-      </h3>
-      <h4>
-        Tech Lead
-        <p class="skills">Java, Javascript</p>
-      </h4>
-    </section>
-
-    <section class="job">
-      <h3>
-        <span class="company">Iron Mountain</span>
-        <span class="timeframe">2000 - 2005</span>
-      </h3>
-      <h4>
-        Software Engineer
-        <p class="skills">Java, Javascript, Progress</p>
-      </h4>
-    </section>
+    <p id="old-experience">
+      Prior experience includes software engineering roles with Iron Mountain,
+      GSI Commerce, and Arris Systems.
+    </p>
 
     <h2>Education</h2>
     <section>
       <h3>
-        <span class="company">Bucknell University</span>
-        <span class="timeframe">1996 - 2000</span>
+        <div class="school">
+          <span class="institution">Bucknell University</span>
+          <span class="position">BS Computer Science and Engineering</span>
+        </div>
+        <p class="timeframe">1996 - 2000</p>
       </h3>
-      <h4>BS Computer Science and Engineering</h4>
     </section>
   </body>
 </html>
