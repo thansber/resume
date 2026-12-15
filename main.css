@@ -11,28 +11,43 @@ body {
 h1,
 h2 {
   color: var(--primary);
+  white-space: nowrap;
 }
 
 header {
   align-items: center;
   display: flex;
   justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+aside {
+  align-items: flex-end;
+  display: flex;
+  flex-direction: column;
 }
 
 aside ol {
-  display: flex;
+  font-size: 90%;
   list-style: none;
+  margin: 0;
+}
+
+aside ol.same-line {
+  display: flex;
+  flex-wrap: wrap;
 }
 
 aside li {
   list-style: none;
+  text-align: right;
 }
 
 aside li + li {
   margin-left: 0.25rem;
 }
 
-aside li + li::before {
+aside ol.same-line li + li::before {
   content: '•';
   margin-right: 0.25rem;
 }
